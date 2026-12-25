@@ -3,7 +3,7 @@
 ## 💥toadXtech64 Evolution💥
 
 <img src="https://raw.githubusercontent.com/Toad114514/Toad114514/refs/heads/main/188a2b3219a94236.png" width="600"/><br>
-***not toadstool btw*** <br>
+***好像什么都要搞一下的toad*** <br>
 [![githubs](https://img.shields.io/badge/Github-black?logo=github&style=flat-square)](https://github.com/toad114514) [![Gitee](https://img.shields.io/badge/Gitee-171717?style=flat-square&logo=gitee&logoColor=C71D23)](https://gitee.com/toadstool) [![Bilibili](https://img.shields.io/badge/Bilibili-pink?style=plastic&logo=bilibili)
  ](https://space.bilibili.com/3494381151586530) [![TDE Translator](https://img.shields.io/badge/Trinity-Translator-blue?style=plastic&logo=weblate)
 ](https://mirror.git.trinitydesktop.org/weblate/user/toad114514/) <br>
@@ -14,8 +14,8 @@
 </div>
 
 ## 关于我自己
-高一low炮。每天都在上学中，写出的代码没啥经验就是拉（能用就行<br>
-个人喜欢玩游戏/写代码/搞Linux（今年暑假买了笔记本），是有规律的英语字母识别组合组织排列者 ~~（俗称写代码）~~ <br>
+高一low炮。每天都在上学中<br>
+其实什么都想搞，但主要还是玩游戏/写代码/搞Linux（今年暑假买了笔记本），是有规律的英语字母识别组合组织排列者 ~~（俗称写代码）~~ <br>
 toad这个名字来自超级马里奥制造2中的四大天王之一大聪明小蓝的英文，后面的114514就是 **(首)**
 ## 技能
 **会一丢丢/熟练**  
