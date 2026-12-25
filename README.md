@@ -10,7 +10,7 @@
 ![GitHub User's stars](https://img.shields.io/github/stars/toad114514)
 ![GitHub followers](https://img.shields.io/github/followers/toad114514)
 ![views](https://komarev.com/ghpvc?username=toad114514&style=flat)
-<p><a href="README_en.md">English</a> | <a href="README.md">中文</a> | <a href="url-social.md">我在哪里混迹?</a></p>
+<p><a href="README_en.md">English</a> | <a href="README.md">中文</a> | <a href="url-social.md">联系我。</a></p>
 </div>
 
 ## 关于我自己
