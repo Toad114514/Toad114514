@@ -12,6 +12,7 @@
  - Toad114514@toadstool in [![Gitee](https://img.shields.io/badge/Gitee-171717?style=plastic&logo=gitee&logoColor=C71D23&label=Code)](https://gitee.com/toadstool)（快陈死亡了。）
  - Toad114514 in [Internet Archive](https://archive.org/details/@toad1145) （来这里观看更多黑历史😱）
  - Toad114514 in [![TDE](https://img.shields.io/badge/Translator-Trinity_Desktop-blue?style=plastic&logo=weblate)](https://mirror.git.trinitydesktop.org/weblate/user/toad114514/) （常驻 Trinity Desktop Environment 简体中文熟肉）
+ - Toad114514 in [![Static Badge](https://img.shields.io/badge/Map-OpenStreetMap-green?logo=openstreetmap)](https://www.openstreetmap.org/user/toad114514) （主攻高州市城区部分我是土著人）
  - Toad114514 in [![Static Badge](https://img.shields.io/badge/%E7%82%B9%E4%B8%AA%E7%8C%AB%E7%A4%BE%E5%8C%BA-orange?style=plastic&label=Code)](https://shequ.codemao.cn/mobile/user/16551623)
  - 如果可以也能通过 Email callme：[邮箱（大号）](mailto:xiaolan2332821@163.com)
 and [邮箱（小号）](mailto:fakelanjian@outlook.com)
