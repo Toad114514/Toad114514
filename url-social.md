@@ -20,7 +20,6 @@ and [邮箱（小号）](mailto:fakelanjian@outlook.com)
 ### 然后还玩了些没什么用的游戏。
  - zhazhajun666958 in **Minecraft Bedrock**
  - toadXtech in **Blue Archive（国服）**
- - toadXtech in **SM64CoopDX CoopNet**
  - Toad114514 in [RetroAchievements](https://retroachievements.org/user/toad114514)
  - toad114514 in **明日方舟终末地（退坑了。）**
  - toad114514 in **SMM:WE & OpenCourseWorld**
